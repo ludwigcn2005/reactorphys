@@ -1,5 +1,8 @@
 # reactorphys
 
+[![tests](https://github.com/ludwigcn2005/reactorphys/actions/workflows/tests.yml/badge.svg)](https://github.com/ludwigcn2005/reactorphys/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A small, readable **reactor physics toolkit** for students and teachers.
 
 `reactorphys` covers the classic first-course calculations of neutronics: number densities and macroscopic cross sections, mean free paths, the four-factor formula, reactivity, point kinetics and moderation. Every function is short, documented and tested against hand-solved exercises, so the code can be read next to the course.
